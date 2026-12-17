@@ -1,0 +1,225 @@
+body {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+    .main-container {
+        display: flex;
+        flex-direction: column;
+
+        .nav {
+            display: flex;
+            gap: 70vw;
+            align-items: center;
+            justify-content: space-around;
+            width: 100vw;
+
+            .logo {
+                height: 4vh;
+                padding-left: 3vw;
+            }
+
+            .icon {
+                display: flex;
+                align-items: center;
+                gap: 1vw;
+
+                .cart {
+                    height: 3vh;
+                }
+
+                .cart-item {
+                    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                    font-weight: 800;
+                    font-size: medium;
+                }
+            }
+        }
+
+        main {
+            padding-bottom: 2vh;
+
+            .bg {
+                background-image: url('./assets/kw-background.png');
+                background-size: cover;
+                height: 320px;
+
+                pre {
+                    color:white;
+                    font-size: small;
+                    b{
+                        color: white;
+                    font-size: 3em;
+                    z-index: 2;
+                    padding: 1vw;
+                    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                }
+                    
+                }
+
+                .text {
+                    color: white;
+                    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                    font-size: small;
+                    padding: 1vw;
+                }
+            }
+
+            .cards {
+                display: flex;
+                flex-direction: column;
+                width: 100vw;
+                gap: 2vw;
+                height: 80vh;
+                padding: 3vh 0vw;
+
+                .title {
+                    font-weight: 700;
+                    font-size: 2vw;
+                }
+
+                .section1 {
+                    display: flex;
+
+                    .card1 {
+                        padding: 0vh 2vw;
+
+                        .books {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+
+                            .bookimage {
+                                height: 32vh;
+                                width: 12vw;
+                            }
+
+                            .name {
+                                font-family: sans-serif;
+                                font-weight: 600;
+                                color: black;
+                            }
+
+                            .author {
+                                font-family: sans-serif;
+                                font-weight: 200;
+                                color: #80807D;
+                                font-size: 2vh;
+                            }
+
+                            .price {
+                                display: flex;
+
+                                button {
+                                    background-color: #6196FF;
+                                    border: none;
+                                    padding: 1vh 1vw;
+
+                                    .shop {
+                                        height: 2vh;
+
+                                    }
+                                }
+
+
+                            }
+                        }
+                    }
+                }
+
+                .section2 {
+                    display: flex;
+
+                    .card1 {
+                        padding: 0vh 2vw;
+
+                        .books {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+
+                            .bookimage {
+                                height: 32vh;
+                                width: 12vw;
+                            }
+
+                            .name {
+                                font-family: sans-serif;
+                                font-weight: 600;
+                                color: black;
+                            }
+
+                            .author {
+                                font-family: sans-serif;
+                                font-weight: 200;
+                                color: #80807D;
+                                font-size: 2vh;
+                            }
+
+                            .price {
+                                display: flex;
+
+                                button {
+                                    background-color: #6196FF;
+                                    border: none;
+                                    padding: 1vh 1vw;
+                                }
+                            }
+
+
+                        }
+                    }
+                }
+                .section3 {
+                    display: flex;
+
+                    .card1 {
+                        padding: 0vh 2vw;
+
+                        .books {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            justify-content: center;
+
+                            .bookimage {
+                                height: 32vh;
+                                width: 12vw;
+                            }
+
+                            .name {
+                                font-family: sans-serif;
+                                font-weight: 600;
+                                color: black;
+                            }
+
+                            .author {
+                                font-family: sans-serif;
+                                font-weight: 200;
+                                color: #80807D;
+                                font-size: 2vh;
+                            }
+
+                            .price {
+                                display: flex;
+
+                                button {
+                                    background-color: #6196FF;
+                                    border: none;
+                                    padding: 1vh 1vw;
+                                }
+                            }
+
+
+                        }
+                    }
+                }
+
+            }
+        }
+
+    }
+
+}
